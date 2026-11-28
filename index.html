@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c36">
+  <title>地鼠识字站 · 每天认识一个汉字</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="words.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><span class="brand">✦ 地鼠识字站</span><span id="stars"></span></header>
+    <div class="tracker">
+      <span id="count"></span><span id="stage"></span>
+      <progress id="progress" max="300" value="0" aria-label="识字进度"></progress>
+    </div>
+    <section class="card" aria-labelledby="title">
+      <p id="label" class="label"></p>
+      <h1 id="title"></h1>
+      <p id="intro"></p>
+      <div id="character" class="character"></div>
+      <p id="example" class="example"></p>
+      <p id="round" class="round" hidden></p>
+      <div id="options" class="options" role="group" aria-label="地鼠洞" hidden></div>
+      <p id="feedback" role="status"></p>
+      <div class="actions">
+        <button id="primary" class="primary" type="button"></button>
+        <button id="audio" type="button">听读音</button>
+      </div>
+    </section>
+    <footer>每完成一课获得 1 颗星，全程未敲错、未回看字卡再得 1 颗。敲错可以重试，错过地鼠会再出现。</footer>
+    <p id="storage" role="status"></p>
+  </main>
+</body>
+</html>
